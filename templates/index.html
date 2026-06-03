@@ -1,0 +1,310 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Acessa_Oredo</title>
+
+    <link rel="stylesheet"
+          href="{{ url_for('static', filename='style.css') }}">
+
+</head>
+
+<body>
+
+    <!-- HERO -->
+
+    <section class="hero">
+
+        <div class="hero-content">
+
+            <h1>Acessa_Oredo</h1>
+
+            <p>
+                Sistema de Agendamento de Equipamentos
+            </p>
+
+            <p class="subtitle">
+                Organização, Controle e Eficiência no uso dos
+                Notebooks e Tablets da Escola Oredo Rodrigues da Cruz
+            </p>
+
+        </div>
+
+    </section>
+
+    <!-- CONTAINER -->
+
+    <div class="container">
+
+        <!-- ESTATÍSTICAS -->
+
+        <div class="stats">
+
+            <div class="stat-card">
+
+                <div class="stat-title">
+                    Notebooks Disponíveis
+                </div>
+
+                <div class="stat-number">
+                    52
+                </div>
+
+            </div>
+
+            <div class="stat-card">
+
+                <div class="stat-title">
+                    Notebooks Quebrados
+                </div>
+
+                <div class="stat-number">
+                    30
+                </div>
+
+            </div>
+
+            <div class="stat-card">
+
+                <div class="stat-title">
+                    Tablets Disponíveis
+                </div>
+
+                <div class="stat-number">
+                    24
+                </div>
+
+            </div>
+
+            <div class="stat-card">
+
+                <div class="stat-title">
+                    Funcionamento
+                </div>
+
+                <div class="stat-number">
+                    17h - 22h
+                </div>
+
+            </div>
+
+        </div>
+
+        <!-- MENU PRINCIPAL -->
+
+        <div class="card">
+
+            <h2>Menu Principal</h2>
+
+            <div class="menu-grid">
+
+                <a href="/login"
+                   class="menu-btn">
+
+                    🔐
+
+                    <span>
+                        Login
+                    </span>
+
+                </a>
+
+                <a href="/dashboard"
+                   class="menu-btn">
+
+                    📊
+
+                    <span>
+                        Dashboard
+                    </span>
+
+                </a>
+
+                <a href="/reserva"
+                   class="menu-btn">
+
+                    📝
+
+                    <span>
+                        Nova Reserva
+                    </span>
+
+                </a>
+
+                <a href="/minhas_reservas"
+                   class="menu-btn">
+
+                    📅
+
+                    <span>
+                        Minhas Reservas
+                    </span>
+
+                </a>
+
+                <a href="/admin"
+                   class="menu-btn">
+
+                    ⚙️
+
+                    <span>
+                        Administração
+                    </span>
+
+                </a>
+
+                <a href="/export"
+                   class="menu-btn">
+
+                    📁
+
+                    <span>
+                        Exportar CSV
+                    </span>
+
+                </a>
+
+            </div>
+
+        </div>
+
+        <!-- SOBRE -->
+
+        <div class="card">
+
+            <h2>Sobre o Sistema</h2>
+
+            <p>
+
+                O Acessa_Oredo foi desenvolvido para controlar o uso
+                dos equipamentos da escola, permitindo que professores
+                realizem reservas de forma rápida, organizada e segura.
+
+            </p>
+
+            <br>
+
+            <p>
+
+                O sistema reduz conflitos de horário,
+                melhora o controle dos equipamentos
+                e mantém um histórico de utilização.
+
+            </p>
+
+        </div>
+
+        <!-- RESUMO -->
+
+        <div class="card">
+
+            <h2>Resumo Geral</h2>
+
+            <div class="grid-3">
+
+                <div class="info-box">
+
+                    <h3>
+                        Equipamentos Totais
+                    </h3>
+
+                    <p>
+                        106
+                    </p>
+
+                </div>
+
+                <div class="info-box">
+
+                    <h3>
+                        Disponíveis
+                    </h3>
+
+                    <p>
+                        76
+                    </p>
+
+                </div>
+
+                <div class="info-box">
+
+                    <h3>
+                        Indisponíveis
+                    </h3>
+
+                    <p>
+                        30
+                    </p>
+
+                </div>
+
+            </div>
+
+        </div>
+
+        <!-- AVISOS -->
+
+        <div class="card">
+
+            <h2>Avisos</h2>
+
+            <ul class="notice-list">
+
+                <li>
+                    Reservas disponíveis das 17h às 22h.
+                </li>
+
+                <li>
+                    Equipamentos quebrados não podem ser reservados.
+                </li>
+
+                <li>
+                    Em caso de problemas, procure a coordenação.
+                </li>
+
+                <li>
+                    Toda reserva fica registrada no sistema.
+                </li>
+
+            </ul>
+
+        </div>
+
+    </div>
+
+    <!-- RODAPÉ -->
+
+    <footer class="footer">
+
+        <h3>Acessa_Oredo</h3>
+
+        <p>
+            Sistema de Agendamento de Equipamentos
+        </p>
+
+        <br>
+
+        <p>
+            Desenvolvimento de Sistemas - 2025
+        </p>
+
+        <br>
+
+        <p>
+
+            Vinícius Leitão |
+            Richard Costa |
+            Lucas Soares |
+            Carlos Gabriel
+
+        </p>
+
+    </footer>
+
+</body>
+
+</html>

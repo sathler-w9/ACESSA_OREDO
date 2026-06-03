@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <title>Administração - Acessa_Oredo</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+
+    <div class="navbar">
+        <h2>Acessa_Oredo - Administração</h2>
+    </div>
+
+    <div class="container">
+
+        <div class="card">
+            <h3>Cadastrar Equipamento</h3>
+
+            <form method="POST" action="/admin/equipamentos">
+
+                <label>Nome</label>
+                <input
+                    type="text"
+                    name="name"
+                    placeholder="Ex: Notebook 83"
+                    required
+                >
+
+                <label>Tipo</label>
+                <select name="type">
+                    <option value="NOTEBOOK">Notebook</option>
+                    <option value="TABLET">Tablet</option>
+                </select>
+
+                <label>Status</label>
+                <select name="status">
+                    <option value="DISPONIVEL">Disponível</option>
+                    <option value="QUEBRADO">Quebrado</option>
+                    <option value="MANUTENCAO">Manutenção</option>
+                </select>
+
+                <button type="submit">
+                    Cadastrar
+                </button>
+
+            </form>
+        </div>
+
+        <div class="card">
+
+            <h3>Equipamentos Cadastrados</h3>
+
+            <table>
+
+                <tr>
+                    <th>ID</th>
+                    <th>Nome</th>
+                    <th>Tipo</th>
+                    <th>Status</th>
+                </tr>
+
+                {% for equipamento in equipamentos %}
+
+                <tr>
+                    <td>{{ equipamento.id }}</td>
+                    <td>{{ equipamento.name }}</td>
+                    <td>{{ equipamento.type }}</td>
+                    <td>{{ equipamento.status }}</td>
+                </tr>
+
+                {% endfor %}
+
+            </table>
+
+        </div>
+
+        <div class="card">
+
+            <h3>Ferramentas</h3>
+
+            <a href="/export">
+                <button>
+                    Exportar Reservas CSV
+                </button>
+            </a>
+
+            <a href="/dashboard">
+                <button>
+                    Voltar ao Dashboard
+                </button>
+            </a>
+
+        </div>
+
+    </div>
+
+</body>
+</html>
